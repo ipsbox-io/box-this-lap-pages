@@ -34,7 +34,7 @@
 <main id="main" class="doc">
   <div class="wrap">
     <h1>プライバシーポリシー<span class="en">Privacy Policy</span></h1>
-    <p class="meta">制定日: 2026年12月8日 ／ Effective: December 8, 2026</p>
+    <p class="meta">制定日: 2026年12月8日 ／ Effective: December 8, 2026<br>改定日: 2026年12月19日（Android 版の記載を追加） ／ Updated: December 19, 2026 (added the Android version)</p>
     <p>BOX合同会社（以下「当社」）は、ゲームアプリ「BOX THIS LAP」（以下「本アプリ」）と、このウェブサイト（https://ipsbox-io.github.io/box-this-lap-pages/、以下「本サイト」）での利用者の情報の扱いについて、次のとおり定めます。</p>
     <p class="en" lang="en">This policy explains how BOX LLC ("we") handles information in the BOX THIS LAP game app (the "App") and on this website, https://ipsbox-io.github.io/box-this-lap-pages/ (the "Site").</p>
 
@@ -43,19 +43,24 @@
     <p class="en" lang="en">The App doesn't collect personal information such as your name, email address, location or device identifiers. There is no account to sign up for, and it contains no analytics or advertising SDKs.</p>
 
     <h2>2. 起動時の確認<span class="en">2. Check at launch</span></h2>
-    <p>本アプリは、起動した時と画面に戻った時に、更新が必要かどうかを当社のサーバー（Cloudflare, Inc. のサービス上）に問い合わせます。送るのは、端末の種類（iPhone・iPad／Mac など）と、アプリのビルド番号だけです。サーバーはこの内容を保存しません。通信のために、サーバーが一時的にIPアドレスなどの接続の情報を扱います。</p>
-    <p>購入が取り消されていないかの確認と、アプリ内で買える「エディットモード」を購入済みかの確認は、端末の中で App Store の購入記録を見て行い、当社には送りません。</p>
-    <p class="en" lang="en">When the App starts or comes back to the front, it asks our server (run on Cloudflare, Inc.'s service) whether an update is needed. It sends only the platform (such as iPhone/iPad or Mac) and the App's build number, and the server keeps nothing. While connected, the server briefly handles connection information such as your IP address. Whether your purchase still stands, and whether you own the in-app Edit Mode, is checked on your device from the App Store's purchase records; nothing about it is sent to us.</p>
+    <p>本アプリは、起動した時と画面に戻った時に、更新が必要かどうかを当社のサーバー（Cloudflare, Inc. のサービス上）に問い合わせます。送るのは、端末の種類（iPhone・iPad／Mac／Android）と、アプリのビルド番号だけです。サーバーはこの内容を保存しません。通信のために、サーバーが一時的にIPアドレスなどの接続の情報を扱います。</p>
+    <p>iPhone・iPad・Mac では、購入が取り消されていないかの確認と、アプリ内で買える「エディットモード」を購入済みかの確認は、端末の中で App Store の購入記録を見て行い、当社には送りません。</p>
+    <p>Android では、本アプリを購入済みかを確かめるため、Google の Play Integrity API が発行する確認用のデータ（トークン）を当社のサーバーに送ります。サーバーはそれを Google に照会して結果をアプリに返すだけで、保存しません。このデータに氏名やメールアドレスは含まれません。「エディットモード」を購入済みかの確認は、端末の中で Google Play の購入記録を見て行います。</p>
+    <p class="en" lang="en">When the App starts or comes back to the front, it asks our server (run on Cloudflare, Inc.'s service) whether an update is needed. It sends only the platform (iPhone/iPad, Mac or Android) and the App's build number, and the server keeps nothing. While connected, the server briefly handles connection information such as your IP address.</p>
+    <p class="en" lang="en">On iPhone, iPad and Mac, whether your purchase still stands, and whether you own the in-app Edit Mode, is checked on your device from the App Store's purchase records; nothing about it is sent to us.</p>
+    <p class="en" lang="en">On Android, to confirm that you own the App, it sends our server a token issued by Google's Play Integrity API. The server only asks Google about it and passes the answer back to the App; it keeps nothing. The token contains no name or email address. Whether you own Edit Mode is checked on your device from Google Play's purchase records.</p>
 
     <h2>3. セーブデータ<span class="en">3. Save data</span></h2>
     <p>セーブデータ（キャリア、チーム、設定など）は、お使いの端末の中に保存されます。端末で iCloud にサインインしている場合は、同じ Apple ID の端末どうしでセーブを共有するために、セーブデータの複製が利用者自身の iCloud にも保存されます。どちらも当社のサーバーには送られず、当社がその内容を見ることはできません。アプリを削除すると、端末の中のセーブデータは削除されます。iCloud の複製は、iPhone の「設定」＞ユーザー名＞「iCloud」から削除できます。</p>
+    <p>Android では、セーブデータは端末の中にだけ保存され、端末どうしの同期はありません。端末で Google のバックアップを有効にしている場合は、Android のしくみにより、アプリのデータが利用者自身の Google アカウントのバックアップに含まれることがあります。</p>
     <p class="en" lang="en">Save data (your career, teams, settings and so on) is stored on your device. If you're signed in to iCloud, a copy is also kept in your own iCloud so your saves are shared between devices on the same Apple ID. Neither is ever sent to us and we can't see them. Deleting the App deletes the saves on that device; the iCloud copy can be deleted in Settings &gt; your name &gt; iCloud.</p>
+    <p class="en" lang="en">On Android, save data stays on the device and is not synced between devices. If you've turned on Google backup, Android may include the App's data in your own Google account backup.</p>
 
     <h2>4. 支払い<span class="en">4. Payment</span></h2>
-    <p>本アプリと、アプリ内の購入（エディットモード）の支払いは、Apple のしくみで処理されます。当社はクレジットカード番号などの支払い情報を受け取りません。</p>
-    <p class="en" lang="en">Purchases of the App and in-app purchases (Edit Mode) are paid through Apple. We never receive your card number or other payment details.</p>
+    <p>本アプリと、アプリ内の購入（エディットモード）の支払いは、iPhone・iPad・Mac では Apple、Android では Google Play のしくみで処理されます。当社はクレジットカード番号などの支払い情報を受け取りません。</p>
+    <p class="en" lang="en">Purchases of the App and in-app purchases (Edit Mode) are paid through Apple on iPhone, iPad and Mac, and through Google Play on Android. We never receive your card number or other payment details.</p>
 
-    <h2>5. Apple を通じて当社が受け取る情報<span class="en">5. Information we receive through Apple</span></h2>
+    <h2>5. Apple・Google を通じて当社が受け取る情報<span class="en">5. Information we receive through Apple and Google</span></h2>
     <p>App Store や TestFlight を運営する Apple は、Apple 自身の方針に沿って情報を扱います。当社が Apple から受け取ることがあるのは、次の情報です。</p>
     <ul>
       <li>βテスト（TestFlight）で、利用者が自分の意思で送ったフィードバック（コメントや画面の写真）と、アプリが異常終了したときの情報</li>
@@ -63,6 +68,8 @@
     </ul>
     <p>これらは、本アプリの不具合の修正と改善のためだけに使います。Apple での情報の扱いは、<a href="https://www.apple.com/jp/legal/privacy/" rel="noopener">Apple のプライバシーポリシー</a>をご覧ください。</p>
     <p class="en" lang="en">Apple runs the App Store and TestFlight and handles information under its own policies. Through Apple, we may receive: feedback you choose to send during a TestFlight beta (comments and screenshots) along with crash reports; and, if you've agreed to "Share with App Developers", aggregated usage and crash statistics that don't identify you. We use this only to fix bugs and improve the App. See <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>.</p>
+    <p>Google Play を運営する Google は、Google 自身の方針に沿って情報を扱います。当社が Google から受け取ることがあるのは、利用者が共有に同意した端末から Google がまとめて提供する、個人を特定しない利用状況や異常終了の統計（Android vitals）と、テスト版で利用者が自分の意思で送ったフィードバックです。使い道は Apple の場合と同じです。Google での情報の扱いは、<a href="https://policies.google.com/privacy?hl=ja" rel="noopener">Google のプライバシーポリシー</a>をご覧ください。</p>
+    <p class="en" lang="en">Google runs Google Play and handles information under its own policies. Through Google, we may receive aggregated usage and crash statistics that don't identify you (Android vitals), from devices whose users agreed to share them, and feedback you choose to send during a test version. We use them in the same way. See <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>.</p>
 
     <h2>6. お問い合わせのメール<span class="en">6. Emails you send us</span></h2>
     <p>お問い合わせでいただいたメールアドレスや内容は、お返事と、お問い合わせに関わる対応のためだけに使います。</p>
