@@ -190,3 +190,4 @@ body { background: var(--navy-950); background-image: none; }
 .hero h1 { font-size: clamp(1.9rem, 5vw, 2.5rem); }
 .store-badge { display: inline-block; }
 .store-badge img { height: 44px; width: auto; }
+.store-badge.google img { height: 57px; }
