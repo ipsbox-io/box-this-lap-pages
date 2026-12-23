@@ -166,7 +166,7 @@ th { width: 32%; color: var(--gold); font-weight: 700; white-space: nowrap; }
 .site-footer p { margin: 4px 0; }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-.btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .nw { white-space: nowrap; }
 
 /* BOX THIS LAP の追加分 */
@@ -188,3 +188,5 @@ h1 .en, h2 .en, h3 .en { color: var(--muted); }
 /* ロゴ画像の地（#0b101a）と背景をそろえる */
 body { background: var(--navy-950); background-image: none; }
 .hero h1 { font-size: clamp(1.9rem, 5vw, 2.5rem); }
+.store-badge { display: inline-block; }
+.store-badge img { height: 44px; width: auto; }
